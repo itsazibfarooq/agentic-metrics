@@ -1,0 +1,4 @@
+browser_use==0.1.41
+langchain_openai
+playwright
+weave

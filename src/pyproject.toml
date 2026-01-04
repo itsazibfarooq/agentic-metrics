@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hal-lite"
+version = "0.1.0"
+description = "A streamlined agent evaluation harness for GAIA and AssistantBench on OpenAI models."
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv",
+    "tenacity>=8.2.0",
+    "docker>=7.1.0",
+    "cryptography>=42.0.0",
+    "openai>=1.52.2",
+    "inspect_ai @ git+https://github.com/UKGovernmentBEIS/inspect_ai@d3a242f74c8a4f42a86d1219eaca12ab620c3be2",
+    "inspect-evals @ git+https://github.com/benediktstroebl/inspect_evals@15a81e27ac7161a39e28f247157e36036a61ef18",
+    "browsergym==0.13.4"
+]
+
+[project.scripts]
+hal-eval = "hal.cli:main"
+
+[tool.setuptools]
+packages = ["hal"]
